@@ -1,0 +1,18 @@
+<html> 
+<head> 
+<title>Display Date</title> 
+</head> 
+<body> 
+<button onclick="showDate()">Display Date</button> 
+<input type="text" id="dateBox"> 
+<script> 
+function showDate() { 
+var today = new Date(); 
+document.getElementById("dateBox").value = 
+(today.getMonth() + 1) + "/" + 
+today.getDate() + "/" + 
+today.getFullYear(); 
+} 
+</script> 
+</body> 
+</html>
